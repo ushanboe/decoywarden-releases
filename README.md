@@ -33,15 +33,15 @@ Grab the installer for your system from the **[latest release](https://github.co
 
 | System | File |
 |---|---|
-| **Windows 10 / 11** | _coming shortly_ |
+| **Windows 10 / 11** | `DecoyWarden-Setup-*.exe` _(code-signed)_ |
 | **Ubuntu · Linux Mint · Debian** | `decoywarden_*_amd64.deb` |
 | **Arch · Survival OS · Omarchy** | `decoywarden-*-x86_64.pkg.tar.zst` |
 | **Raspberry Pi OS (64-bit)** | `decoywarden_*_arm64.deb` |
-| **DecoyWarden Protect** (secure documents, free) | `.deb` / browser extension `.zip` _(Windows `.exe` coming shortly)_ |
+| **DecoyWarden Protect** (secure documents, free) | `DecoyWarden-Protect-Setup-*.exe` / `.deb` / browser extension `.zip` |
 
-> **Windows build coming shortly.** It's being finalised — we're clearing a Microsoft Defender false-positive
-> (brand-new unsigned installers get wrongly flagged) and adding code signing. **Linux and Raspberry Pi are available now.**
-> Join the waitlist at [decoywarden.com](https://www.decoywarden.com) to hear when the Windows build is ready.
+> **Windows installers are code-signed** (publisher **Patrick Boe**). Because the certificate is brand-new,
+> Windows SmartScreen may still show a "Windows protected your PC" prompt for a little while — click
+> **More info → Run anyway**. It's safe, it fades as more people install, and every file has a published checksum.
 
 ## What it does
 
