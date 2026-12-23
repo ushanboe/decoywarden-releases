@@ -50,7 +50,8 @@ Grab the installer for your system from the **[latest release](https://github.co
 - **Fake servers** — pretend SSH, FTP, Telnet, web, NAS, SMB and remote-desktop services on your network. Nobody honest uses them, so any device that pokes one is reported.
 - **Every install looks different** — bait and servers are drawn from large pools and made to fit *your* computer, so there's no fixed signature to spot.
 - **Keeps hackers busy** — slow "tarpit" lanes, a never-ending **AI-agent maze**, and a fake shell waste an automated attacker's time for ages. *(Pro:* **AI deception** plays a believable fake world live, so AI tools dig deeper into nothing.)
-- **Beyond your machine** *(Pro)* — a **stolen-password alarm** and an **outside alarm** tell you if bait is used even after it's copied off the computer. **Stealth mode** hides DecoyWarden from whoever's on the machine.
+- **Stolen-password alarm** — if anyone tries a password from the bait on a fake server, you know at once.
+- **Beyond your machine** *(Pro)* — the **outside alarm** tells you if bait is used even after it's copied off the computer. **Stealth mode** hides DecoyWarden from whoever's on the machine.
 
 **The alerts — how you find out**
 - **Plain-English alerts** with step-by-step *what to do* — no jargon, no log files.
@@ -78,8 +79,9 @@ Full write-up: [decoywarden.com/tested](https://www.decoywarden.com/tested.html)
 | | Starter (Free) | Pro — one-time |
 |---|---|---|
 | Core alarm (bait files, fake servers, phone alerts) | ✓ | ✓ |
+| AI maze · runs on a Raspberry Pi | ✓ | ✓ |
 | DecoyWarden Protect | ✓ | ✓ |
-| AI deception · outside alarm · stealth · Pi box · priority support | — | ✓ |
+| Outside alarm · AI deception · stealth mode · priority support | — | ✓ |
 | All minor updates for the version | fixes only | ✓ |
 
 Pricing and Pro keys: **[decoywarden.com/pricing](https://www.decoywarden.com/pricing.html)**.
